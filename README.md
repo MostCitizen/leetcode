@@ -10,19 +10,4 @@
 
 **Total Solved:** 269
 
-Last Updated: 2026-11-29 09:15 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0045-jump-game-ii](https://github.com/MostCitizen/leetcode/tree/master/0045-jump-game-ii) |
-## Dynamic Programming
-|  |
-| ------- |
-| [0045-jump-game-ii](https://github.com/MostCitizen/leetcode/tree/master/0045-jump-game-ii) |
-## Greedy
-|  |
-| ------- |
-| [0045-jump-game-ii](https://github.com/MostCitizen/leetcode/tree/master/0045-jump-game-ii) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-11-29 11:21 UTC
