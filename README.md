@@ -4,21 +4,10 @@
 
 | Language | Easy | Medium | Hard | Total |
 |----------|------|--------|------|--------|
-| C++ | 76 | 162 | 11 | 249 |
+| C++ | 77 | 162 | 11 | 250 |
 | Python | 1 | 1 | 0 | 2 |
 | SQL | 16 | 3 | 0 | 19 |
 
-**Total Solved:** 270
+**Total Solved:** 271
 
-Last Updated: 2026-11-30 10:13 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Two Pointers
-|  |
-| ------- |
-| [3884-first-matching-character-from-both-ends](https://github.com/MostCitizen/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
-## String
-|  |
-| ------- |
-| [3884-first-matching-character-from-both-ends](https://github.com/MostCitizen/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-04 07:13 UTC
