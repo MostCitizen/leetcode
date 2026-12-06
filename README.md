@@ -10,19 +10,4 @@
 
 **Total Solved:** 271
 
-Last Updated: 2026-12-06 09:27 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0012-integer-to-roman](https://github.com/MostCitizen/leetcode/tree/master/0012-integer-to-roman) |
-## Math
-|  |
-| ------- |
-| [0012-integer-to-roman](https://github.com/MostCitizen/leetcode/tree/master/0012-integer-to-roman) |
-## String
-|  |
-| ------- |
-| [0012-integer-to-roman](https://github.com/MostCitizen/leetcode/tree/master/0012-integer-to-roman) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-06 09:52 UTC
