@@ -10,11 +10,4 @@
 
 **Total Solved:** 272
 
-Last Updated: 2026-12-08 08:28 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## String
-|  |
-| ------- |
-| [0058-length-of-last-word](https://github.com/MostCitizen/leetcode/tree/master/0058-length-of-last-word) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-08 10:11 UTC
