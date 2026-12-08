@@ -11,3 +11,14 @@
 **Total Solved:** 271
 
 Last Updated: 2026-12-06 09:52 UTC
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/MostCitizen/leetcode/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/MostCitizen/leetcode/tree/master/2256-minimum-average-difference) |
+<!---LeetCode Topics End-->
