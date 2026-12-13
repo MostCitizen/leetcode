@@ -10,19 +10,4 @@
 
 **Total Solved:** 275
 
-Last Updated: 2026-12-13 11:26 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Hash Table
-|  |
-| ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/MostCitizen/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
-## String
-|  |
-| ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/MostCitizen/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
-## Sliding Window
-|  |
-| ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/MostCitizen/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-13 13:37 UTC
