@@ -10,19 +10,4 @@
 
 **Total Solved:** 275
 
-Last Updated: 2026-12-13 10:43 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0011-container-with-most-water](https://github.com/MostCitizen/leetcode/tree/master/0011-container-with-most-water) |
-## Two Pointers
-|  |
-| ------- |
-| [0011-container-with-most-water](https://github.com/MostCitizen/leetcode/tree/master/0011-container-with-most-water) |
-## Greedy
-|  |
-| ------- |
-| [0011-container-with-most-water](https://github.com/MostCitizen/leetcode/tree/master/0011-container-with-most-water) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-13 10:53 UTC
