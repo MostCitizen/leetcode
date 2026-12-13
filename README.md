@@ -11,3 +11,10 @@
 **Total Solved:** 274
 
 Last Updated: 2026-12-12 09:03 UTC
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/MostCitizen/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+<!---LeetCode Topics End-->
