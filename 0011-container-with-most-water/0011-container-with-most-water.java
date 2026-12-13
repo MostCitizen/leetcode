@@ -1,11 +1,17 @@
 class Solution {
-    public int maxArea(int[] height) {
+    public int maxArea(int[] heights) {
+        int height = 0;
+        int left = 0, right = heights.length-1;
         int m = 0;
-        int left =0, right = height.length-1;
         while(left < right){
-            m = Math.max(m, (right-left) * Math.min(height[left], height[right]));
-            if(height[left] < height[right]) left++;
-            else right--;
+            int len = right - left;
+            height = Math.min(heights[left], heights[right]);
+            m = Math.max(m, len * height);
+            if(heights[left] < heights[right]){
+                left++;
+            }else {
+                right--;
+            }
         }
         return m;
     }
