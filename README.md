@@ -4,21 +4,10 @@
 
 | Language | Easy | Medium | Hard | Total |
 |----------|------|--------|------|--------|
-| C++ | 78 | 166 | 11 | 255 |
+| C++ | 78 | 167 | 11 | 256 |
 | Python | 1 | 1 | 0 | 2 |
 | SQL | 16 | 3 | 0 | 19 |
 
-**Total Solved:** 276
+**Total Solved:** 277
 
-Last Updated: 2026-12-20 15:48 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Math
-|  |
-| ------- |
-| [0319-bulb-switcher](https://github.com/MostCitizen/leetcode/tree/master/0319-bulb-switcher) |
-## Brainteaser
-|  |
-| ------- |
-| [0319-bulb-switcher](https://github.com/MostCitizen/leetcode/tree/master/0319-bulb-switcher) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-24 17:25 UTC
