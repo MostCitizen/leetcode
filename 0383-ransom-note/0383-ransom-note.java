@@ -1,19 +1,13 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
-        int rSize = ransomNote.length();
-        int mSize = magazine.length();
-        if(rSize > mSize) return false;
-        int index = 0;
-        char[] rArr = ransomNote.toCharArray();
-        Arrays.sort(rArr);
-        char[] mArr = magazine.toCharArray();
-        Arrays.sort(mArr);
-        for(int i=0;i<mSize;i++){
-            if(index == rSize) break; 
-            else if(rArr[index] == mArr[i]){
-                index++;
-            }
+        int arr[] = new int[26];
+        for(int i=0;i<magazine.length();i++){
+            arr[magazine.charAt(i)-'a']++;
         }
-        return index == rSize;
+        for(int i=0;i<ransomNote.length();i++){
+            if(--arr[ransomNote.charAt(i)-'a'] < 0) return false;
+        }
+
+        return true;
     }
 }
