@@ -4,29 +4,10 @@
 
 | Language | Easy | Medium | Hard | Total |
 |----------|------|--------|------|--------|
-| C++ | 79 | 167 | 11 | 257 |
+| C++ | 80 | 167 | 11 | 258 |
 | Python | 1 | 1 | 0 | 2 |
 | SQL | 16 | 3 | 0 | 19 |
 
-**Total Solved:** 278
+**Total Solved:** 279
 
-Last Updated: 2026-12-27 08:02 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/MostCitizen/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## Hash Table
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/MostCitizen/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## String
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/MostCitizen/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-## Counting
-|  |
-| ------- |
-| [2053-kth-distinct-string-in-an-array](https://github.com/MostCitizen/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
-<!---LeetCode Topics End-->
+Last Updated: 2026-12-30 07:55 UTC
