@@ -11,3 +11,10 @@
 **Total Solved:** 279
 
 Last Updated: 2026-12-30 08:01 UTC
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/MostCitizen/leetcode/tree/master/1791-find-center-of-star-graph) |
+<!---LeetCode Topics End-->
