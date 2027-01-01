@@ -4,21 +4,10 @@
 
 | Language | Easy | Medium | Hard | Total |
 |----------|------|--------|------|--------|
-| C++ | 79 | 167 | 11 | 257 |
+| C++ | 80 | 167 | 11 | 258 |
 | Python | 3 | 1 | 0 | 4 |
 | SQL | 16 | 3 | 0 | 19 |
 
-**Total Solved:** 280
+**Total Solved:** 281
 
-Last Updated: 2026-12-31 19:52 UTC
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Binary Search
-|  |
-| ------- |
-| [0278-first-bad-version](https://github.com/MostCitizen/leetcode/tree/master/0278-first-bad-version) |
-## Interactive
-|  |
-| ------- |
-| [0278-first-bad-version](https://github.com/MostCitizen/leetcode/tree/master/0278-first-bad-version) |
-<!---LeetCode Topics End-->
+Last Updated: 2027-01-01 11:30 UTC
